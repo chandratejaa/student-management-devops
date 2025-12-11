@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# environment
+.env
+
+# editor
+.vscode/
+.DS_Store
+
+# builds
+dist/
+build/
+
+# docker compose overrides
+docker-compose.override.yml
